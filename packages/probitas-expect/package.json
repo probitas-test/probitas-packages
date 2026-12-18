@@ -37,15 +37,14 @@
     "@probitas-test/client-sql": "workspace:*",
     "@probitas-test/client-sqs": "workspace:*",
     "@probitas-test/core": "workspace:*",
-    "diff": "^7"
+    "diff": "^9"
   },
   "devDependencies": {
     "@core/errorutil": "npm:@jsr/core__errorutil@^1",
     "@probitas-test/internal-testing": "workspace:*",
     "@std/assert": "npm:@jsr/std__assert@^1",
     "@std/expect": "npm:@jsr/std__expect@^1",
-    "@std/testing": "npm:@jsr/std__testing@^1",
-    "@types/diff": "7"
+    "@std/testing": "npm:@jsr/std__testing@^1"
   },
   "publishConfig": {
     "access": "public"
