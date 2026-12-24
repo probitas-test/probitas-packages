@@ -9,8 +9,8 @@
     "@logtape/logtape": "npm:@logtape/logtape@^1.3.11",
     "@logtape/logtape/": "npm:@logtape/logtape@^1.3.11/",
     "@probitas-test/client": "jsr:@probitas/client@^0.5.0",
-    "mongodb": "npm:mongodb@^6.12.0",
-    "mongodb/": "npm:mongodb@^6.12.0/"
+    "mongodb": "npm:mongodb@^7.10.1",
+    "mongodb/": "npm:mongodb@^7.10.1/"
   },
   "publish": {
     "exclude": [
