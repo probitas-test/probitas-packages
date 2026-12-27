@@ -22,8 +22,8 @@
     "@probitas-test/core/selector": "jsr:@probitas/core@^0.3.2/selector",
     "@probitas-test/core/stack": "jsr:@probitas/core@^0.3.2/stack",
     "@probitas-test/core/theme": "jsr:@probitas/core@^0.3.2/theme",
-    "diff": "npm:diff@^7",
-    "diff/": "npm:diff@^7/"
+    "diff": "npm:diff@^9",
+    "diff/": "npm:diff@^9/"
   },
   "publish": {
     "exclude": [
